@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FED7AA"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bg)"/>
+  <circle cx="490" cy="80" r="46" fill="#F97316" opacity="0.22"/>
+  <circle cx="490" cy="80" r="30" fill="#F97316" opacity="0.4"/>
+  <!-- Sugarcane stalks -->
+  <path d="M120 320L155 95" stroke="#16A34A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M155 95L130 60M155 95L185 65" stroke="#15803D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M480 320L445 95" stroke="#16A34A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M445 95L415 65M445 95L470 60" stroke="#15803D" stroke-width="6" stroke-linecap="round"/>
+  <!-- Pongal Pot -->
+  <ellipse cx="300" cy="295" rx="95" ry="20" fill="#EA580C" opacity="0.2"/>
+  <path d="M225 220C225 180 375 180 375 220C375 270 340 295 300 295C260 295 225 270 225 220Z" fill="#C2410C"/>
+  <ellipse cx="300" cy="195" rx="58" ry="14" fill="#9A3412"/>
+  <path d="M242 205C265 220 335 220 358 205" stroke="#FED7AA" stroke-width="5" stroke-linecap="round"/>
+  <!-- Overflowing Pongal -->
+  <path d="M258 192C265 170 285 162 300 165C315 162 335 170 342 192C330 202 270 202 258 192Z" fill="#FFFFFF"/>
+  <circle cx="280" cy="182" r="8" fill="#FFF7ED"/>
+  <circle cx="316" cy="180" r="9" fill="#FFF7ED"/>
+  <!-- Kolam dots -->
+  <circle cx="200" cy="315" r="4" fill="#F97316"/>
+  <circle cx="230" cy="325" r="4" fill="#16A34A"/>
+  <circle cx="370" cy="325" r="4" fill="#16A34A"/>
+  <circle cx="400" cy="315" r="4" fill="#F97316"/>
+  <text x="300" y="55" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700" fill="#9A3412">Pongal Celebration</text>
+  <text x="300" y="82" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#C2410C">Sri Vidya Matriculation Hr. Sec. School</text>
+</svg>

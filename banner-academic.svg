@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="ag" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F2937"/>
+      <stop offset="60%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#ag)"/>
+  <!-- Open Book & Graduation Cap -->
+  <path d="M250 165C295 145 355 150 400 175C445 150 505 145 550 165V275C505 255 445 260 400 285C355 260 295 255 250 275V165Z" fill="#FFF7ED"/>
+  <path d="M400 175V285" stroke="#F97316" stroke-width="4"/>
+  <!-- Graduation Cap -->
+  <path d="M400 72L485 108L400 144L315 108L400 72Z" fill="#F97316"/>
+  <path d="M348 124V156C348 156 372 172 400 172C428 172 452 156 452 156V124L400 146L348 124Z" fill="#FED7AA"/>
+  <path d="M475 112V156" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="475" cy="160" r="6" fill="#16A34A"/>
+  <text x="400" y="348" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="2">ACADEMIC EXCELLENCE &amp; WORKSHOPS</text>
+</svg>

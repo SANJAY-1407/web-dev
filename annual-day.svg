@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="600" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F2937"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bg2)"/>
+  <!-- Stage Curtains -->
+  <path d="M0 0H120C100 120 80 240 0 360V0Z" fill="#EA580C"/>
+  <path d="M600 0H480C500 120 520 240 600 360V0Z" fill="#EA580C"/>
+  <!-- Spotlights -->
+  <polygon points="180,0 280,270 120,270" fill="#FED7AA" opacity="0.16"/>
+  <polygon points="420,0 480,270 320,270" fill="#F97316" opacity="0.18"/>
+  <!-- Stage floor -->
+  <rect x="70" y="265" width="460" height="35" rx="6" fill="#F97316"/>
+  <!-- Trophy -->
+  <path d="M275 165H325V200C325 215 314 228 300 228C286 228 275 215 275 200V165Z" fill="#FBBF24"/>
+  <rect x="294" y="228" width="12" height="20" fill="#F59E0B"/>
+  <rect x="278" y="246" width="44" height="12" rx="3" fill="#D97706"/>
+  <!-- Stars -->
+  <circle cx="210" cy="130" r="5" fill="#FBBF24"/>
+  <circle cx="390" cy="130" r="5" fill="#FBBF24"/>
+  <circle cx="300" cy="110" r="6" fill="#FED7AA"/>
+  <text x="300" y="65" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Annual Day 2026</text>
+  <text x="300" y="92" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#FED7AA">Awards, Drama &amp; Grand Cultural Evening</text>
+</svg>

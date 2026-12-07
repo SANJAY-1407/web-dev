@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="sg" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="60%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#sg)"/>
+  <!-- Grid pattern -->
+  <path d="M0 100H800M0 200H800M0 300H800M200 0V400M400 0V400M600 0V400" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <!-- Atom orbits -->
+  <ellipse cx="400" cy="185" rx="130" ry="48" transform="rotate(30 400 185)" stroke="#F97316" stroke-width="4" opacity="0.85"/>
+  <ellipse cx="400" cy="185" rx="130" ry="48" transform="rotate(-30 400 185)" stroke="#FED7AA" stroke-width="4" opacity="0.85"/>
+  <ellipse cx="400" cy="185" rx="130" ry="48" transform="rotate(90 400 185)" stroke="#22C55E" stroke-width="4" opacity="0.75"/>
+  <circle cx="400" cy="185" r="22" fill="#F97316"/>
+  <circle cx="400" cy="185" r="10" fill="#FFF7ED"/>
+  <!-- Flask & Gear accents -->
+  <circle cx="515" cy="120" r="8" fill="#FEF08A"/>
+  <circle cx="285" cy="250" r="8" fill="#22C55E"/>
+  <circle cx="400" cy="58" r="7" fill="#FED7AA"/>
+  <text x="400" y="355" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="2">SCIENCE &amp; INNOVATION EXPO</text>
+</svg>

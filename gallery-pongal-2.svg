@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#FFF7ED"/>
+  <rect x="20" y="20" width="560" height="360" rx="20" fill="#FED7AA" opacity="0.45"/>
+  <!-- Kolam floor art -->
+  <circle cx="300" cy="210" r="120" fill="#FFFFFF"/>
+  <circle cx="300" cy="210" r="102" stroke="#F97316" stroke-width="5" stroke-dasharray="14 8"/>
+  <path d="M300 120L330 180L390 210L330 240L300 300L270 240L210 210L270 180L300 120Z" fill="#F97316"/>
+  <path d="M236 146L300 175L364 146L335 210L364 274L300 245L236 274L265 210L236 146Z" fill="#16A34A" opacity="0.85"/>
+  <circle cx="300" cy="210" r="24" fill="#FEF08A"/>
+  <text x="300" y="362" text-anchor="middle" fill="#9A3412" font-family="system-ui, sans-serif" font-size="16" font-weight="700">TRADITIONAL KOLAM COMPETITION</text>
+</svg>

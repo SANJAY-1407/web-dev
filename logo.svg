@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="6" y="14" width="52" height="44" rx="10" fill="#F97316"/>
+  <rect x="10" y="26" width="44" height="28" rx="6" fill="#FFFFFF"/>
+  <rect x="18" y="8" width="6" height="12" rx="3" fill="#EA580C"/>
+  <rect x="40" y="8" width="6" height="12" rx="3" fill="#EA580C"/>
+  <circle cx="20" cy="35" r="3" fill="#FED7AA"/>
+  <circle cx="32" cy="35" r="3" fill="#FED7AA"/>
+  <circle cx="44" cy="35" r="3" fill="#FED7AA"/>
+  <circle cx="20" cy="46" r="3" fill="#FED7AA"/>
+  <circle cx="32" cy="46" r="3" fill="#16A34A"/>
+  <!-- Graduation Cap Overlay -->
+  <path d="M32 2L52 10L32 18L12 10L32 2Z" fill="#1F2937" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M22 14V20C22 22.5 26.5 24.5 32 24.5C37.5 24.5 42 22.5 42 20V14" fill="#374151" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M49 11.5V21" stroke="#FBBF24" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="49" cy="22" r="2" fill="#FBBF24"/>
+</svg>

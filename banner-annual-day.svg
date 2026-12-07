@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="55%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#FED7AA" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#g1)"/>
+  <rect width="800" height="400" fill="url(#spot)"/>
+  <!-- Stage Curtains -->
+  <path d="M0 0H180C140 120 150 260 90 400H0V0Z" fill="#7C2D12" opacity="0.5"/>
+  <path d="M800 0H620C660 120 650 260 710 400H800V0Z" fill="#7C2D12" opacity="0.5"/>
+  <!-- Confetti & Festive Lights -->
+  <circle cx="160" cy="80" r="8" fill="#FEF08A" opacity="0.8"/>
+  <circle cx="240" cy="50" r="5" fill="#FED7AA" opacity="0.9"/>
+  <circle cx="560" cy="60" r="7" fill="#FEF08A" opacity="0.8"/>
+  <circle cx="640" cy="95" r="6" fill="#BBF7D0" opacity="0.8"/>
+  <rect x="300" y="45" width="12" height="12" rx="2" transform="rotate(25 300 45)" fill="#FDE047" opacity="0.7"/>
+  <rect x="490" y="40" width="10" height="10" rx="2" transform="rotate(-15 490 40)" fill="#FED7AA" opacity="0.8"/>
+  <!-- Stage Floor -->
+  <ellipse cx="400" cy="340" rx="300" ry="42" fill="#FFF7ED" opacity="0.22"/>
+  <!-- Trophy & Graduation Emblem -->
+  <circle cx="400" cy="185" r="86" fill="#FFFFFF" opacity="0.14"/>
+  <path d="M355 150H445V195C445 220 425 240 400 240C375 240 355 220 355 195V150Z" fill="#FEF08A"/>
+  <path d="M355 162H330C324 162 320 168 322 175C325 190 338 200 355 200" stroke="#FEF08A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M445 162H470C476 162 480 168 478 175C475 190 462 200 445 200" stroke="#FEF08A" stroke-width="8" stroke-linecap="round"/>
+  <rect x="390" y="238" width="20" height="32" fill="#FDE047"/>
+  <rect x="364" y="268" width="72" height="16" rx="6" fill="#FFFFFF"/>
+  <path d="M400 172L406 184L420 186L410 196L412 210L400 203L388 210L390 196L380 186L394 184L400 172Z" fill="#EA580C"/>
+  <text x="400" y="348" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="2">SRI VIDYA ANNUAL CELEBRATION</text>
+</svg>

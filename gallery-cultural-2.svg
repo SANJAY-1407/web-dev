@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#7C2D12"/>
+  <circle cx="300" cy="180" r="130" fill="#F97316" opacity="0.25"/>
+  <!-- Classical Lamp (Kuthuvilakku) -->
+  <ellipse cx="300" cy="295" rx="58" ry="12" fill="#FDE047"/>
+  <rect x="292" y="175" width="16" height="118" fill="#FACC15"/>
+  <path d="M245 190C245 215 355 215 355 190L342 176H258L245 190Z" fill="#FEF08A"/>
+  <path d="M300 95C315 120 322 140 300 160C278 140 285 120 300 95Z" fill="#FB923C"/>
+  <path d="M300 112C309 128 312 140 300 154C288 140 291 128 300 112Z" fill="#FEF08A"/>
+  <text x="300" y="358" text-anchor="middle" fill="#FED7AA" font-family="system-ui, sans-serif" font-size="16" font-weight="700">CLASSICAL DANCE &amp; LAMP LIGHTING</text>
+</svg>

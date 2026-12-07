@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#0F172A"/>
+  <!-- Robotics & Solar Exhibition -->
+  <rect x="130" y="130" width="140" height="140" rx="20" fill="#1E293B" stroke="#F97316" stroke-width="4"/>
+  <circle cx="175" cy="185" r="14" fill="#22C55E"/>
+  <circle cx="225" cy="185" r="14" fill="#22C55E"/>
+  <rect x="170" y="222" width="60" height="14" rx="7" fill="#FED7AA"/>
+  <!-- Solar Panel -->
+  <polygon points="340,250 480,190 510,250 370,310" fill="#2563EB" stroke="#93C5FD" stroke-width="3"/>
+  <circle cx="445" cy="110" r="34" fill="#FDE047"/>
+  <text x="300" y="362" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="16" font-weight="700">STUDENT ROBOTICS &amp; SOLAR MODELS</text>
+</svg>

@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventSchool – School Event Management System</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ==================== AUTHENTICATION VIEW ==================== -->
+  <div id="auth-view" class="auth-view">
+    <div class="auth-container">
+      <div class="auth-hero">
+        <div class="auth-brand">
+          <img src="assets/logo.svg" alt="EventSchool Logo" class="brand-logo-lg" />
+          <div>
+            <h1>EventSchool</h1>
+            <span class="school-tag">Sri Vidya Matriculation Higher Secondary School</span>
+          </div>
+        </div>
+        <p class="auth-location"><i class="fa-solid fa-location-dot"></i> Coimbatore, Tamil Nadu, India</p>
+        <h2>Orchestrate Every School Event With Clarity &amp; Precision</h2>
+        <p class="auth-subtitle">
+          A unified platform for administrators, event coordinators, teachers, and student volunteers to plan schedules, track budgets, manage registrations, and analyze participation.
+        </p>
+        <div class="auth-highlights">
+          <div class="highlight-item">
+            <i class="fa-solid fa-calendar-check"></i>
+            <div>
+              <strong>24+ Annual Events</strong>
+              <span>Pongal, Annual Day, Science Expo &amp; more</span>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            <div>
+              <strong>Real-Time Budget Tracking</strong>
+              <span>Live expense breakdown in INR (₹)</span>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <i class="fa-solid fa-users-gear"></i>
+            <div>
+              <strong>Role-Based Demo Access</strong>
+              <span>Admin, Coordinator &amp; Volunteer portals</span>
+            </div>
+          </div>
+        </div>
+        <div class="demo-security-note">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span><strong>Frontend Demo Notice:</strong> Authentication and roles are simulated locally via LocalStorage for demonstration purposes, not production-grade security.</span>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-auth-tab="login">Sign In</button>
+          <button type="button" class="auth-tab" data-auth-tab="register">Register</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="login-form" class="auth-form active" novalidate>
+          <h3>Welcome back</h3>
+          <p class="form-sub">Sign in to access the EventSchool dashboard</p>
+
+          <div class="form-group">
+            <label for="login-username">Username</label>
+            <div class="input-icon">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" id="login-username" placeholder="Enter username (e.g. admin)" required />
+            </div>
+            <small class="field-error" id="login-username-err"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <div class="input-icon">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="login-password" placeholder="Enter password" required />
+              <button type="button" class="toggle-pw" data-target="login-password" aria-label="Toggle password visibility">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+            <small class="field-error" id="login-password-err"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            <i class="fa-solid fa-right-to-bracket"></i> Sign In to Dashboard
+          </button>
+
+          <div class="demo-creds-box">
+            <span class="demo-label">Quick Demo Login (Click to fill &amp; sign in):</span>
+            <div class="demo-pills">
+              <button type="button" class="demo-pill" data-user="admin" data-pass="admin123">
+                <i class="fa-solid fa-user-shield"></i> Admin (Karthik)
+              </button>
+              <button type="button" class="demo-pill" data-user="priya" data-pass="priya123">
+                <i class="fa-solid fa-clipboard-user"></i> Coordinator (Priya)
+              </button>
+              <button type="button" class="demo-pill" data-user="arjun" data-pass="arjun123">
+                <i class="fa-solid fa-hands-helping"></i> Volunteer (Arjun)
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Register Form -->
+        <form id="register-form" class="auth-form" novalidate>
+          <h3>Create Demo Account</h3>
+          <p class="form-sub">Register a new staff or volunteer account</p>
+
+          <div class="form-group">
+            <label for="reg-fullname">Full Name</label>
+            <div class="input-icon">
+              <i class="fa-solid fa-id-card"></i>
+              <input type="text" id="reg-fullname" placeholder="e.g. Divya Srinivasan" required />
+            </div>
+            <small class="field-error" id="reg-fullname-err"></small>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="reg-username">Username</label>
+              <div class="input-icon">
+                <i class="fa-solid fa-at"></i>
+                <input type="text" id="reg-username" placeholder="divya" required />
+              </div>
+              <small class="field-error" id="reg-username-err"></small>
+            </div>
+            <div class="form-group">
+              <label for="reg-role">Role</label>
+              <select id="reg-role" required>
+                <option value="Coordinator">Coordinator</option>
+                <option value="Volunteer">Volunteer</option>
+                <option value="Admin">Admin</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-email">School Email</label>
+            <div class="input-icon">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" id="reg-email" placeholder="divya@srividya.edu.in" required />
+            </div>
+            <small class="field-error" id="reg-email-err"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-password">Password (min 6 chars)</label>
+            <div class="input-icon">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="reg-password" placeholder="Create password" required minlength="6" />
+            </div>
+            <small class="field-error" id="reg-password-err"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            <i class="fa-solid fa-user-plus"></i> Create Account &amp; Sign In
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN APPLICATION SHELL ==================== -->
+  <div id="app-shell" class="app-shell hidden">
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <img src="assets/logo.svg" alt="EventSchool" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">EventSchool</span>
+            <span class="brand-sub">Sri Vidya MHSS</span>
+          </div>
+        </div>
+        <button type="button" id="sidebar-close" class="icon-btn mobile-only" aria-label="Close sidebar">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <div class="nav-group-label">Overview</div>
+        <button class="nav-item active" data-section="dashboard" data-roles="Admin,Coordinator,Volunteer">
+          <i class="fa-solid fa-chart-pie"></i><span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-section="events" data-roles="Admin,Coordinator,Volunteer">
+          <i class="fa-solid fa-calendar-days"></i><span>Events</span>
+        </button>
+        <button class="nav-item" data-section="calendar" data-roles="Admin,Coordinator,Volunteer">
+          <i class="fa-solid fa-calendar-week"></i><span>Event Calendar</span>
+        </button>
+
+        <div class="nav-group-label">Operations</div>
+        <button class="nav-item" data-section="registrations" data-roles="Admin,Coordinator">
+          <i class="fa-solid fa-user-check"></i><span>Registrations</span>
+        </button>
+        <button class="nav-item" data-section="schedule" data-roles="Admin,Coordinator,Volunteer">
+          <i class="fa-solid fa-clock"></i><span>Schedule Planning</span>
+        </button>
+        <button class="nav-item" data-section="resources" data-roles="Admin,Coordinator">
+          <i class="fa-solid fa-boxes-stacked"></i><span>Resources</span>
+        </button>
+        <button class="nav-item" data-section="volunteers" data-roles="Admin,Coordinator,Volunteer">
+          <i class="fa-solid fa-hands-helping"></i><span>Volunteers</span>
+        </button>
+
+        <div class="nav-group-label">Finance &amp; Media</div>
+        <button class="nav-item" data-section="budget" data-roles="Admin,Coordinator">
+          <i class="fa-solid fa-wallet"></i><span>Budget Tracking</span>
+        </button>
+        <button class="nav-item" data-section="gallery" data-roles="Admin,Coordinator,Volunteer">
+          <i class="fa-solid fa-images"></i><span>Photo Gallery</span>
+        </button>
+        <button class="nav-item" data-section="reports" data-roles="Admin,Coordinator">
+          <i class="fa-solid fa-chart-line"></i><span>Reports &amp; Analytics</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-card">
+          <div class="user-avatar" id="sidebar-avatar">KR</div>
+          <div class="user-meta">
+            <strong id="sidebar-username">Karthik Raj</strong>
+            <span class="role-badge" id="sidebar-role">Admin</span>
+          </div>
+        </div>
+        <div class="sidebar-actions">
+          <button type="button" id="reset-data-btn" class="btn btn-ghost btn-sm" title="Reset Demo Data">
+            <i class="fa-solid fa-rotate-left"></i> Reset
+          </button>
+          <button type="button" id="logout-btn" class="btn btn-outline-danger btn-sm">
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrapper">
+      <!-- Top Navbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div>
+            <h1 id="page-title" class="page-title">Dashboard</h1>
+            <p class="page-breadcrumb" id="page-subtitle">Sri Vidya Matriculation Higher Secondary School • Coimbatore</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="global-search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="global-search-input" placeholder="Search events, students, volunteers..." />
+            <div id="global-search-results" class="search-dropdown hidden"></div>
+          </div>
+
+          <button type="button" id="topbar-new-event-btn" class="btn btn-primary btn-sm hide-volunteer">
+            <i class="fa-solid fa-plus"></i> <span class="hide-sm">New Event</span>
+          </button>
+
+          <button type="button" id="theme-toggle-btn" class="icon-btn" title="Toggle Dark/Light Mode" aria-label="Toggle theme">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+          <div class="notification-wrapper">
+            <button type="button" id="notification-btn" class="icon-btn" title="Notifications" aria-label="Notifications">
+              <i class="fa-solid fa-bell"></i>
+              <span class="badge-dot" id="notif-badge">3</span>
+            </button>
+            <div id="notification-panel" class="notification-panel hidden">
+              <div class="notif-header">
+                <strong>Notifications</strong>
+                <button type="button" id="mark-all-read-btn" class="link-btn">Mark all read</button>
+              </div>
+              <div id="notification-list" class="notif-list"></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main id="main-content" class="main-content">
+        <!-- 1. DASHBOARD SECTION -->
+        <section id="section-dashboard" class="page-section active">
+          <!-- KPI Stats Grid -->
+          <div class="stats-grid" id="dashboard-stats-grid"></div>
+
+          <!-- Quick Actions -->
+          <div class="card quick-actions-card">
+            <div class="card-header">
+              <h3><i class="fa-solid fa-bolt text-orange"></i> Quick Actions</h3>
+            </div>
+            <div class="quick-actions-grid">
+              <button type="button" class="quick-btn hide-volunteer" data-quick="new-event">
+                <i class="fa-solid fa-calendar-plus"></i><span>Create Event</span>
+              </button>
+              <button type="button" class="quick-btn hide-volunteer" data-quick="new-registration">
+                <i class="fa-solid fa-user-plus"></i><span>Add Registration</span>
+              </button>
+              <button type="button" class="quick-btn hide-volunteer" data-quick="new-expense">
+                <i class="fa-solid fa-receipt"></i><span>Record Expense</span>
+              </button>
+              <button type="button" class="quick-btn" data-quick="view-schedule">
+                <i class="fa-solid fa-clock"></i><span>Plan Schedule</span>
+              </button>
+              <button type="button" class="quick-btn" data-quick="view-volunteers">
+                <i class="fa-solid fa-hands-helping"></i><span>Assign Volunteer</span>
+              </button>
+              <button type="button" class="quick-btn hide-volunteer" data-quick="view-reports">
+                <i class="fa-solid fa-file-csv"></i><span>Export Reports</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Charts Row -->
+          <div class="grid-2-1">
+            <div class="card">
+              <div class="card-header">
+                <h3>Monthly Event Statistics</h3>
+                <span class="chip chip-orange">Academic Year 2026</span>
+              </div>
+              <div class="chart-box">
+                <canvas id="dash-monthly-chart"></canvas>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h3>Event Categories</h3>
+              </div>
+              <div class="chart-box">
+                <canvas id="dash-category-chart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dashboard Lower Grids -->
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>Upcoming Events</h3>
+                <button type="button" class="link-btn" data-nav="events">View All</button>
+              </div>
+              <div id="dash-upcoming-events" class="list-stack"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3>Budget Overview</h3>
+                <button type="button" class="link-btn" data-nav="budget">Manage Budget</button>
+              </div>
+              <div id="dash-budget-overview"></div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>Recent Registrations</h3>
+                <button type="button" class="link-btn" data-nav="registrations">View All</button>
+              </div>
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Student</th>
+                      <th>Event</th>
+                      <th>Class</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dash-recent-registrations"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3>Recent Activities</h3>
+              </div>
+              <div id="dash-recent-activities" class="activity-feed"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. EVENTS MODULE -->
+        <section id="section-events" class="page-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-filters">
+              <div class="input-icon">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="event-search" placeholder="Search events or venue..." />
+              </div>
+              <select id="event-filter-category">
+                <option value="">All Categories</option>
+                <option value="Academic Events">Academic Events</option>
+                <option value="Cultural Events">Cultural Events</option>
+                <option value="Sports Events">Sports Events</option>
+                <option value="Workshops">Workshops</option>
+                <option value="Parent-Teacher Meetings">Parent-Teacher Meetings</option>
+                <option value="Celebrations">Celebrations</option>
+              </select>
+              <select id="event-filter-status">
+                <option value="">All Statuses</option>
+                <option value="Planning">Planning</option>
+                <option value="Open for Registration">Open for Registration</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+                <option value="Cancelled">Cancelled</option>
+              </select>
+              <input type="date" id="event-filter-date" title="Filter by date" />
+              <select id="event-sort">
+                <option value="date-asc">Sort: Date (Earliest)</option>
+                <option value="date-desc">Sort: Date (Latest)</option>
+                <option value="title-asc">Sort: Title (A-Z)</option>
+                <option value="budget-desc">Sort: Budget (High-Low)</option>
+              </select>
+            </div>
+            <div class="toolbar-actions">
+              <div class="view-toggle">
+                <button type="button" class="view-btn active" data-event-view="cards" title="Cards View">
+                  <i class="fa-solid fa-grip"></i>
+                </button>
+                <button type="button" class="view-btn" data-event-view="table" title="Table View">
+                  <i class="fa-solid fa-list"></i>
+                </button>
+              </div>
+              <button type="button" id="add-event-btn" class="btn btn-primary hide-volunteer">
+                <i class="fa-solid fa-plus"></i> Create Event
+              </button>
+            </div>
+          </div>
+
+          <div id="events-cards-container" class="events-grid"></div>
+          <div id="events-table-container" class="card hidden">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Event Title</th>
+                    <th>Category</th>
+                    <th>Date &amp; Time</th>
+                    <th>Venue</th>
+                    <th>Registrations</th>
+                    <th>Budget</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="events-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. REGISTRATIONS MODULE -->
+        <section id="section-registrations" class="page-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-filters">
+              <div class="input-icon">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="reg-search" placeholder="Search name, ID, email..." />
+              </div>
+              <select id="reg-filter-event">
+                <option value="">All Events</option>
+              </select>
+              <select id="reg-filter-type">
+                <option value="">All Types</option>
+                <option value="Student">Student</option>
+                <option value="Teacher">Teacher</option>
+                <option value="Parent">Parent</option>
+                <option value="Guest">Guest</option>
+              </select>
+              <select id="reg-filter-attendance">
+                <option value="">All Attendance</option>
+                <option value="Present">Present</option>
+                <option value="Absent">Absent</option>
+                <option value="Registered">Registered</option>
+              </select>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" id="export-registrations-btn" class="btn btn-outline">
+                <i class="fa-solid fa-file-csv"></i> Export CSV
+              </button>
+              <button type="button" id="add-participant-btn" class="btn btn-primary">
+                <i class="fa-solid fa-user-plus"></i> Add Participant
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Reg ID</th>
+                    <th>Participant</th>
+                    <th>Class / Dept</th>
+                    <th>Contact</th>
+                    <th>Type</th>
+                    <th>Selected Event</th>
+                    <th>Reg Date</th>
+                    <th>Attendance</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="registrations-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. SCHEDULE PLANNING MODULE -->
+        <section id="section-schedule" class="page-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-filters">
+              <label for="schedule-event-select" class="inline-label">Select Event:</label>
+              <select id="schedule-event-select"></select>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" id="add-schedule-btn" class="btn btn-primary hide-volunteer">
+                <i class="fa-solid fa-plus"></i> Add Activity
+              </button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3 id="schedule-event-title">Event Schedule</h3>
+              <span class="chip chip-orange" id="schedule-count-chip">0 Activities</span>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Activity</th>
+                    <th>Coordinator</th>
+                    <th>Location / Notes</th>
+                    <th class="hide-volunteer">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="schedule-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. RESOURCE MANAGEMENT MODULE -->
+        <section id="section-resources" class="page-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-filters">
+              <div class="input-icon">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="resource-search" placeholder="Search resources..." />
+              </div>
+              <select id="resource-filter-status">
+                <option value="">All Statuses</option>
+                <option value="Available">Available</option>
+                <option value="Booked">Booked</option>
+                <option value="Maintenance">Maintenance</option>
+              </select>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" id="add-resource-btn" class="btn btn-primary">
+                <i class="fa-solid fa-plus"></i> Add Resource
+              </button>
+            </div>
+          </div>
+
+          <div class="stats-grid compact" id="resource-stats-grid"></div>
+
+          <div class="card">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Resource Name</th>
+                    <th>Category</th>
+                    <th>Total Qty</th>
+                    <th>Available</th>
+                    <th>Booking Status</th>
+                    <th>Assigned Event</th>
+                    <th>Est. Cost</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="resources-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. VOLUNTEER COORDINATION MODULE -->
+        <section id="section-volunteers" class="page-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-filters">
+              <div class="input-icon">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="volunteer-search" placeholder="Search volunteers or tasks..." />
+              </div>
+              <select id="volunteer-filter-avail">
+                <option value="">All Availability</option>
+                <option value="Available">Available</option>
+                <option value="Assigned">Assigned</option>
+                <option value="On Leave">On Leave</option>
+              </select>
+              <select id="volunteer-filter-task-status">
+                <option value="">All Task Status</option>
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Completed">Completed</option>
+              </select>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" id="add-volunteer-btn" class="btn btn-primary hide-volunteer">
+                <i class="fa-solid fa-user-plus"></i> Add Volunteer
+              </button>
+            </div>
+          </div>
+
+          <div id="volunteers-grid" class="cards-grid-3"></div>
+        </section>
+
+        <!-- 7. BUDGET TRACKING MODULE -->
+        <section id="section-budget" class="page-section">
+          <div class="stats-grid compact" id="budget-stats-grid"></div>
+
+          <div class="grid-2-1">
+            <div class="card">
+              <div class="card-header">
+                <h3>Transactions Ledger</h3>
+                <div class="btn-group">
+                  <button type="button" id="export-budget-btn" class="btn btn-outline btn-sm">
+                    <i class="fa-solid fa-file-csv"></i> Export Report
+                  </button>
+                  <button type="button" id="add-income-btn" class="btn btn-success btn-sm">
+                    <i class="fa-solid fa-plus"></i> Add Income
+                  </button>
+                  <button type="button" id="add-expense-btn" class="btn btn-primary btn-sm">
+                    <i class="fa-solid fa-minus"></i> Add Expense
+                  </button>
+                </div>
+              </div>
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Date</th>
+                      <th>Description</th>
+                      <th>Category</th>
+                      <th>Type</th>
+                      <th>Amount</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="budget-table-body"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3>Expense Breakdown</h3>
+              </div>
+              <div class="chart-box">
+                <canvas id="budget-expense-chart"></canvas>
+              </div>
+              <div id="budget-category-summary" class="category-bars"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. PHOTO GALLERY MODULE -->
+        <section id="section-gallery" class="page-section">
+          <div class="section-toolbar card">
+            <div class="toolbar-filters">
+              <div class="filter-pills" id="gallery-filter-pills">
+                <button type="button" class="pill active" data-gallery-cat="All">All Photos</button>
+                <button type="button" class="pill" data-gallery-cat="Pongal Celebration">Pongal Celebration</button>
+                <button type="button" class="pill" data-gallery-cat="Annual Day">Annual Day</button>
+                <button type="button" class="pill" data-gallery-cat="Sports Day">Sports Day</button>
+                <button type="button" class="pill" data-gallery-cat="Cultural Festival">Cultural Festival</button>
+                <button type="button" class="pill" data-gallery-cat="Science Exhibition">Science Exhibition</button>
+              </div>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" id="upload-photo-btn" class="btn btn-primary hide-volunteer">
+                <i class="fa-solid fa-cloud-arrow-up"></i> Upload Photo
+              </button>
+            </div>
+          </div>
+
+          <div id="gallery-grid" class="gallery-grid"></div>
+        </section>
+
+        <!-- 9. EVENT CALENDAR MODULE -->
+        <section id="section-calendar" class="page-section">
+          <div class="card">
+            <div class="calendar-header">
+              <div class="calendar-nav">
+                <button type="button" id="cal-prev-btn" class="icon-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                <h3 id="cal-month-label">January 2026</h3>
+                <button type="button" id="cal-next-btn" class="icon-btn"><i class="fa-solid fa-chevron-right"></i></button>
+              </div>
+              <button type="button" id="cal-today-btn" class="btn btn-outline btn-sm">Today</button>
+            </div>
+            <div class="calendar-weekdays">
+              <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+            </div>
+            <div id="calendar-days-grid" class="calendar-grid"></div>
+          </div>
+        </section>
+
+        <!-- 10. REPORTS & ANALYTICS MODULE -->
+        <section id="section-reports" class="page-section">
+          <div class="section-toolbar card">
+            <div>
+              <h3>School Event Analytics &amp; Exports</h3>
+              <p class="text-muted">Comprehensive metrics for Sri Vidya Matriculation Higher Secondary School</p>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" id="export-full-report-btn" class="btn btn-primary">
+                <i class="fa-solid fa-download"></i> Export Full Summary CSV
+              </button>
+            </div>
+          </div>
+
+          <div class="stats-grid compact" id="reports-kpi-grid"></div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h3>Event Participation (Bar Chart)</h3>
+                <button type="button" class="btn btn-ghost btn-sm" data-export-report="participation">
+                  <i class="fa-solid fa-file-csv"></i> CSV
+                </button>
+              </div>
+              <div class="chart-box"><canvas id="rep-participation-chart"></canvas></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3>Student Attendance Breakdown (Pie Chart)</h3>
+                <button type="button" class="btn btn-ghost btn-sm" data-export-report="attendance">
+                  <i class="fa-solid fa-file-csv"></i> CSV
+                </button>
+              </div>
+              <div class="chart-box"><canvas id="rep-attendance-chart"></canvas></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3>Monthly Event Statistics (Line Chart)</h3>
+                <button type="button" class="btn btn-ghost btn-sm" data-export-report="monthly">
+                  <i class="fa-solid fa-file-csv"></i> CSV
+                </button>
+              </div>
+              <div class="chart-box"><canvas id="rep-monthly-chart"></canvas></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h3>Event Expenses &amp; Volunteer Performance (Doughnut)</h3>
+                <button type="button" class="btn btn-ghost btn-sm" data-export-report="volunteers">
+                  <i class="fa-solid fa-file-csv"></i> CSV
+                </button>
+              </div>
+              <div class="chart-box"><canvas id="rep-expenses-chart"></canvas></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- Event Create / Edit Modal -->
+  <div id="event-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="event-modal-title">Create New Event</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="event-form" class="modal-body" novalidate>
+        <input type="hidden" id="ev-id" />
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="ev-title">Event Title *</label>
+            <input type="text" id="ev-title" required placeholder="e.g. Pongal Celebration" />
+          </div>
+          <div class="form-group">
+            <label for="ev-category">Event Category *</label>
+            <select id="ev-category" required>
+              <option value="Academic Events">Academic Events</option>
+              <option value="Cultural Events">Cultural Events</option>
+              <option value="Sports Events">Sports Events</option>
+              <option value="Workshops">Workshops</option>
+              <option value="Parent-Teacher Meetings">Parent-Teacher Meetings</option>
+              <option value="Celebrations">Celebrations</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="ev-desc">Event Description *</label>
+          <textarea id="ev-desc" rows="3" required placeholder="Describe the objectives, highlights, and audience..."></textarea>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group">
+            <label for="ev-date">Event Date *</label>
+            <input type="date" id="ev-date" required />
+          </div>
+          <div class="form-group">
+            <label for="ev-start">Start Time *</label>
+            <input type="time" id="ev-start" required />
+          </div>
+          <div class="form-group">
+            <label for="ev-end">End Time *</label>
+            <input type="time" id="ev-end" required />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="ev-venue">Venue *</label>
+            <input type="text" id="ev-venue" required placeholder="e.g. Main Auditorium" />
+          </div>
+          <div class="form-group">
+            <label for="ev-organizer">Event Organizer *</label>
+            <input type="text" id="ev-organizer" required placeholder="e.g. Priya Lakshmi" />
+          </div>
+        </div>
+
+        <div class="form-row-3">
+          <div class="form-group">
+            <label for="ev-max">Max Participants *</label>
+            <input type="number" id="ev-max" min="1" required placeholder="200" />
+          </div>
+          <div class="form-group">
+            <label for="ev-budget">Event Budget (₹) *</label>
+            <input type="number" id="ev-budget" min="0" required placeholder="25000" />
+          </div>
+          <div class="form-group">
+            <label for="ev-status">Event Status *</label>
+            <select id="ev-status" required>
+              <option value="Planning">Planning</option>
+              <option value="Open for Registration">Open for Registration</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Completed">Completed</option>
+              <option value="Cancelled">Cancelled</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="ev-speakers">Speakers / Chief Guests (comma-separated)</label>
+          <input type="text" id="ev-speakers" placeholder="e.g. Dr. Ramesh Kumar, Meenakshi Devi" />
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary"><i class="fa-solid fa-check"></i> Save Event</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Event Details Modal -->
+  <div id="event-details-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog modal-xl">
+      <div class="modal-header">
+        <h3 id="details-modal-title">Event Details</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="event-details-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Participant Create / Edit Modal -->
+  <div id="participant-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="participant-modal-title">Add Participant</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="participant-form" class="modal-body" novalidate>
+        <input type="hidden" id="part-id" />
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="part-name">Student / Participant Name *</label>
+            <input type="text" id="part-name" required placeholder="e.g. Aravind Kumar" />
+          </div>
+          <div class="form-group">
+            <label for="part-regid">Registration ID *</label>
+            <input type="text" id="part-regid" required placeholder="REG-2026-001" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="part-class">Class *</label>
+            <input type="text" id="part-class" required placeholder="e.g. XII - A" />
+          </div>
+          <div class="form-group">
+            <label for="part-dept">Department *</label>
+            <input type="text" id="part-dept" required placeholder="e.g. Computer Science" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="part-email">Email *</label>
+            <input type="email" id="part-email" required placeholder="student@srividya.edu.in" />
+          </div>
+          <div class="form-group">
+            <label for="part-phone">Phone Number *</label>
+            <input type="tel" id="part-phone" required placeholder="9876543210" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="part-type">Participant Type *</label>
+            <select id="part-type" required>
+              <option value="Student">Student</option>
+              <option value="Teacher">Teacher</option>
+              <option value="Parent">Parent</option>
+              <option value="Guest">Guest</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="part-event">Selected Event *</label>
+            <select id="part-event" required></select>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="part-date">Registration Date *</label>
+            <input type="date" id="part-date" required />
+          </div>
+          <div class="form-group">
+            <label for="part-attendance">Attendance Status *</label>
+            <select id="part-attendance" required>
+              <option value="Registered">Registered</option>
+              <option value="Present">Present</option>
+              <option value="Absent">Absent</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Participant</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Schedule Activity Modal -->
+  <div id="schedule-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="schedule-modal-title">Add Schedule Activity</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="schedule-form" class="modal-body" novalidate>
+        <input type="hidden" id="sched-id" />
+        <div class="form-group">
+          <label for="sched-time">Time *</label>
+          <input type="text" id="sched-time" required placeholder="e.g. 9:00 AM" />
+        </div>
+        <div class="form-group">
+          <label for="sched-activity">Activity *</label>
+          <input type="text" id="sched-activity" required placeholder="e.g. Welcome Address" />
+        </div>
+        <div class="form-group">
+          <label for="sched-coordinator">Coordinator *</label>
+          <input type="text" id="sched-coordinator" required placeholder="e.g. Karthik Raj" />
+        </div>
+        <div class="form-group">
+          <label for="sched-notes">Location / Notes</label>
+          <input type="text" id="sched-notes" placeholder="e.g. Main Stage" />
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Activity</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Resource Modal -->
+  <div id="resource-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="resource-modal-title">Add Resource</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="resource-form" class="modal-body" novalidate>
+        <input type="hidden" id="res-id" />
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="res-name">Resource Name *</label>
+            <input type="text" id="res-name" required placeholder="e.g. Main Auditorium" />
+          </div>
+          <div class="form-group">
+            <label for="res-category">Category *</label>
+            <select id="res-category" required>
+              <option value="Venue">Venue</option>
+              <option value="Audio/Visual">Audio/Visual</option>
+              <option value="Furniture">Furniture</option>
+              <option value="Sports Gear">Sports Gear</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row-3">
+          <div class="form-group">
+            <label for="res-qty">Total Qty *</label>
+            <input type="number" id="res-qty" min="1" required />
+          </div>
+          <div class="form-group">
+            <label for="res-avail">Available *</label>
+            <input type="number" id="res-avail" min="0" required />
+          </div>
+          <div class="form-group">
+            <label for="res-cost">Est. Cost (₹) *</label>
+            <input type="number" id="res-cost" min="0" required />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="res-status">Booking Status *</label>
+            <select id="res-status" required>
+              <option value="Available">Available</option>
+              <option value="Booked">Booked</option>
+              <option value="Maintenance">Maintenance</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="res-event">Assigned Event</label>
+            <input type="text" id="res-event" placeholder="e.g. Pongal Celebration" />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Resource</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Volunteer Modal -->
+  <div id="volunteer-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="volunteer-modal-title">Add Volunteer</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="volunteer-form" class="modal-body" novalidate>
+        <input type="hidden" id="vol-id" />
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="vol-name">Volunteer Name *</label>
+            <input type="text" id="vol-name" required placeholder="e.g. Santhosh Raj" />
+          </div>
+          <div class="form-group">
+            <label for="vol-role">Role / Dept *</label>
+            <input type="text" id="vol-role" required placeholder="e.g. Student Volunteer (XII-B)" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="vol-phone">Phone *</label>
+            <input type="tel" id="vol-phone" required placeholder="9876543210" />
+          </div>
+          <div class="form-group">
+            <label for="vol-avail">Availability *</label>
+            <select id="vol-avail" required>
+              <option value="Available">Available</option>
+              <option value="Assigned">Assigned</option>
+              <option value="On Leave">On Leave</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="vol-task">Assigned Task *</label>
+          <input type="text" id="vol-task" required placeholder="e.g. Stage & Microphone Setup" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="vol-event">Assigned Event *</label>
+            <input type="text" id="vol-event" required placeholder="e.g. Pongal Celebration" />
+          </div>
+          <div class="form-group">
+            <label for="vol-task-status">Task Status *</label>
+            <select id="vol-task-status" required>
+              <option value="Pending">Pending</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Completed">Completed</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Volunteer</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Budget Transaction Modal -->
+  <div id="budget-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="budget-modal-title">Add Transaction</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="budget-form" class="modal-body" novalidate>
+        <input type="hidden" id="bud-id" />
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="bud-type">Transaction Type *</label>
+            <select id="bud-type" required>
+              <option value="Expense">Expense</option>
+              <option value="Income">Income / Grant</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="bud-category">Category *</label>
+            <select id="bud-category" required>
+              <option value="Venue Expenses">Venue Expenses</option>
+              <option value="Food Expenses">Food Expenses</option>
+              <option value="Decoration">Decoration</option>
+              <option value="Equipment">Equipment</option>
+              <option value="Other Expenses">Other Expenses</option>
+              <option value="School Budget">School Budget / Grant</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="bud-desc">Description *</label>
+          <input type="text" id="bud-desc" required placeholder="e.g. Auditorium stage lighting rental" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="bud-amount">Amount (₹) *</label>
+            <input type="number" id="bud-amount" min="1" required placeholder="5000" />
+          </div>
+          <div class="form-group">
+            <label for="bud-date">Date *</label>
+            <input type="date" id="bud-date" required />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Transaction</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Gallery Upload Modal -->
+  <div id="gallery-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Upload Event Photo</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="gallery-form" class="modal-body" novalidate>
+        <div class="form-group">
+          <label for="gal-title">Photo Title *</label>
+          <input type="text" id="gal-title" required placeholder="e.g. Pongal Kolam Competition" />
+        </div>
+        <div class="form-group">
+          <label for="gal-category">Category *</label>
+          <select id="gal-category" required>
+            <option value="Pongal Celebration">Pongal Celebration</option>
+            <option value="Annual Day">Annual Day</option>
+            <option value="Sports Day">Sports Day</option>
+            <option value="Cultural Festival">Cultural Festival</option>
+            <option value="Science Exhibition">Science Exhibition</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="gal-file">Select Image *</label>
+          <input type="file" id="gal-file" accept="image/*" required />
+        </div>
+        <div id="gal-preview-box" class="upload-preview hidden">
+          <img id="gal-preview-img" src="" alt="Preview" />
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          <button type="submit" class="btn btn-primary">Upload to Gallery</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="lightbox-title">Photo</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+        <p id="lightbox-meta" class="text-muted"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation Dialog Modal -->
+  <div id="confirm-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog modal-sm">
+      <div class="modal-header">
+        <h3 id="confirm-title">Confirm Action</h3>
+        <button type="button" class="icon-btn modal-close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-message">Are you sure you want to proceed?</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" id="confirm-cancel-btn">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirm-ok-btn">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

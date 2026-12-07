@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="spg" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#16A34A"/>
+      <stop offset="60%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#spg)"/>
+  <!-- Stadium arcs -->
+  <circle cx="400" cy="220" r="260" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.18"/>
+  <circle cx="400" cy="220" r="180" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.22"/>
+  <!-- Cricket Wickets & Bat / Ball -->
+  <rect x="372" y="120" width="10" height="145" rx="5" fill="#FFF7ED"/>
+  <rect x="395" y="120" width="10" height="145" rx="5" fill="#FFF7ED"/>
+  <rect x="418" y="120" width="10" height="145" rx="5" fill="#FFF7ED"/>
+  <rect x="370" y="114" width="28" height="7" rx="3" fill="#FDE047"/>
+  <rect x="402" y="114" width="28" height="7" rx="3" fill="#FDE047"/>
+  <!-- Cricket Ball -->
+  <circle cx="495" cy="185" r="34" fill="#DC2626"/>
+  <path d="M472 162C490 180 498 195 516 210" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="5 4"/>
+  <!-- Gold Medal -->
+  <circle cx="295" cy="185" r="32" fill="#FDE047"/>
+  <circle cx="295" cy="185" r="22" stroke="#EA580C" stroke-width="3"/>
+  <text x="400" y="348" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="2">INTER-SCHOOL SPORTS &amp; CRICKET</text>
+</svg>

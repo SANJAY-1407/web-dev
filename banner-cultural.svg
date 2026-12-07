@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="cg" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="50%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#cg)"/>
+  <!-- Traditional Mandala / Kolam Motif -->
+  <circle cx="400" cy="185" r="115" stroke="#FFF7ED" stroke-width="3" stroke-dasharray="8 8" opacity="0.5"/>
+  <circle cx="400" cy="185" r="82" fill="#FFF7ED" opacity="0.18"/>
+  <path d="M400 95L428 157L490 185L428 213L400 275L372 213L310 185L372 157L400 95Z" fill="#FEF08A" opacity="0.9"/>
+  <circle cx="400" cy="185" r="28" fill="#EA580C"/>
+  <circle cx="400" cy="185" r="14" fill="#FFFFFF"/>
+  <!-- Musical Notes -->
+  <circle cx="205" cy="210" r="14" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M219 210V135L265 120V195" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="251" cy="195" r="14" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="575" cy="195" r="14" fill="#FEF08A" opacity="0.85"/>
+  <path d="M589 195V125" stroke="#FEF08A" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <path d="M589 125C610 130 618 145 612 162" stroke="#FEF08A" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <text x="400" y="348" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="2">TAMIL CULTURAL &amp; ARTS FESTIVAL</text>
+</svg>

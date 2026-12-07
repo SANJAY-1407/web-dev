@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#ECFDF5"/>
+  <!-- Running Track -->
+  <rect x="40" y="220" width="520" height="110" rx="55" fill="#F97316"/>
+  <rect x="60" y="238" width="480" height="74" rx="37" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="12 8"/>
+  <!-- Winner Podium -->
+  <rect x="255" y="105" width="90" height="95" rx="8" fill="#16A34A"/>
+  <rect x="165" y="135" width="85" height="65" rx="8" fill="#22C55E"/>
+  <rect x="350" y="150" width="85" height="50" rx="8" fill="#86EFAC"/>
+  <text x="300" y="160" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">1</text>
+  <text x="207" y="175" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="800">2</text>
+  <text x="392" y="182" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="20" font-weight="800">3</text>
+  <text x="300" y="368" text-anchor="middle" fill="#14532D" font-family="system-ui, sans-serif" font-size="16" font-weight="700">ATHLETICS TRACK &amp; VICTORY PODIUM</text>
+</svg>
